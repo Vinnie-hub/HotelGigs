@@ -1,10 +1,10 @@
 /* Referral capture.
-   Priority: ?ref= in the URL  >  last saved ref  >  "sydney".
+   Priority: ?ref= in the URL  >  last saved ref  >  "jenterke".
    Rewrites every lipahub.com/register.php link, including the hotel cards that
    app.js re-renders every few seconds. */
 (function () {
   "use strict";
-  var DEFAULT_REF = "sydney", KEY = "hotelgigs-ref";
+  var DEFAULT_REF = "jenterke", KEY = "hotelgigs-ref";
   var SEL = 'a[href^="https://lipahub.com/register.php"]';
   function clean(v) { v = String(v || "").trim().replace(/^@+/, ""); return /^[A-Za-z0-9._-]{1,40}$/.test(v) ? v : ""; }
 
